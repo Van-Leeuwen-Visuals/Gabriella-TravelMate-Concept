@@ -1,0 +1,6 @@
+{
+  "name": "Travel Friends",
+  "description": "Sociaal reisplatform dat reizigers koppelt aan locals voor echte vriendschappen, verborgen pareltjes, gezamenlijke activiteiten en samen verder reizen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
